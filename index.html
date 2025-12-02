@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Portfolio — Basic HTML</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; color:#222;}
+        header {background: #000; color: #fff; padding: 20px;}
+        nav a {color: #fff; margin-right: 15px; text-decoration: none;}
+        .container {max-width: 1000px; margin: 20px auto; padding: 0 16px;}
+        .card {background: #fff; padding: 16px; border-radius: 6px; margin-bottom: 20px; border: 1px solid #ddd;}
+        .gallery {display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;}
+        .gallery img {width: 100%; height: 180px; object-fit: cover; border-radius: 6px;}
+        form input, form textarea, form select {width: 100%; padding: 8px; margin: 6px 0; border: 1px solid #ccc; border-radius: 4px;}
+        footer {text-align: center; padding: 20px; color: #666; font-size: 0.9rem;}
+        @media(max-width: 700px) {.gallery {grid-template-columns: 1fr 1fr;} }
+        @media(max-width: 500px) {.gallery {grid-template-columns: 1fr;} }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>LensCraft Photography</h1>
+        <nav>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#categories">Categories</a>
+            <a href="#booking">Book Session</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section id="portfolio" class="card">
+        <h2>Featured Portfolio</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Portrait Photo">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nature Photo">
+            <img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4" alt="Event Photo">
+            <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df" alt="Landscape Photo">
+            <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094" alt="Street Photo">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Wedding Photo">
+        </div>
+        <p>These are sample showcase images. Replace URLs with your own project photos.</p>
+    </section>
+
+    <section id="categories" class="card">
+        <h2>Photography Categories</h2>
+        <ul>
+            <li><strong>Portrait Photography</strong> – Professional headshots, lifestyle portraits.</li>
+            <li><strong>Wedding Photography</strong> – Engagement, wedding day coverage, candid moments.</li>
+            <li><strong>Event Photography</strong> – Corporate events, concerts, celebrations.</li>
+            <li><strong>Nature & Wildlife</strong> – Landscapes, animals, nature storytelling.</li>
+            <li><strong>Product & Brand Photography</strong> – Commercial shoots for businesses.</li>
+            <li><strong>Street & Travel Photography</strong> – Capturing raw emotions and places.</li>
+        </ul>
+    </section>
+
+    <section id="booking" class="card">
+        <h2>Book a Photography Session</h2>
+        <p>This form uses <code>mailto:</code> since the site is built using only HTML. It will open your email app.</p>
+
+        <form action="mailto:bookings@lenscraft.example" method="GET" enctype="text/plain">
+            <label for="name">Full Name</label>
+            <input id="name" name="Name" type="text" placeholder="Your Name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="Email" type="email" placeholder="you@example.com" required>
+
+            <label for="session">Select Photography Type</label>
+            <select id="session" name="Session Type">
+                <option>Portrait</option>
+                <option>Wedding</option>
+                <option>Event</option>
+                <option>Nature</option>
+                <option>Product Shoot</option>
+                <option>Travel/Street</option>
+            </select>
+
+            <label for="date">Preferred Date</label>
+            <input id="date" name="Preferred Date" type="text" placeholder="e.g., 2026-04-12">
+
+            <label for="details">Shoot Details</label>
+            <textarea id="details" name="Details" rows="4" placeholder="Describe your requirements..."></textarea>
+
+            <input type="submit" value="Send Booking Request via Email">
+        </form>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:info@lenscraft.example">info@lenscraft.example</a></p>
+        <p>Phone: +1-555-234-7850</p>
+        <p>Studio: ayushi photography,Gaziabad</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 LensCraft Photography — Basic HTML Portfolio</p>
+</footer>
+
+</body>
+</html>
